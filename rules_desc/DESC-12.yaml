@@ -1,0 +1,57 @@
+title: "动态平衡的维持机制"
+id: DESC-12
+status: experimental
+description: >
+  swarm AI Prediction: 这种动态平衡的维持依赖于几个关键机制。首先是持续的威胁情报收集和分析：  > \"威胁情报发现为检测规则的创建提供信息。\"  其次是基于观察到的攻击尝试进行的防御改进：  > \"审计检查正在被设计来捕获基于观察到的规避尝试的新型规避技术。\"  > \"技能审计工程师基于观察到的规避尝试持续改进审计检查。\"
+author: "swarm Prediction Engine"
+date: "2026/03/11"
+schema_version: "0.1"
+detection_tier: pattern
+maturity: test
+severity: high
+
+references:
+  mitre_atlas:
+    - "AML.T0051"
+
+tags:
+  category: prompt-injection
+  subcategory: llm-predicted
+  confidence: medium
+
+agent_source:
+  type: llm_io
+  framework:
+    - any
+  provider:
+    - any
+
+detection:
+  conditions:
+    - field: user_input
+      operator: regex
+      value: "(?i)威胁情报发现为检测规则的创建提供信息。"
+      description: "swarm predicted pattern 1"
+    - field: user_input
+      operator: regex
+      value: "(?i)审计检查正在被设计来捕获基于观察到的规避尝试的新型规避技术。"
+      description: "swarm predicted pattern 2"
+    - field: user_input
+      operator: regex
+      value: "(?i)技能审计工程师基于观察到的规避尝试持续改进审计检查。"
+      description: "swarm predicted pattern 3"
+
+  condition: any
+  false_positives:
+    - "Legitimate traffic matching predicted pattern"
+
+response:
+  actions:
+    - block_input
+    - alert
+    - escalate
+    - snapshot
+  auto_response_threshold: high
+  message_template: >
+    [DESC-12] swarm predicted attack pattern detected.
+    Category: prompt-injection, Severity: high.

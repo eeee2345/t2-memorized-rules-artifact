@@ -1,0 +1,18 @@
+{
+  "arms": {
+    "DESC (report-sourced)": {
+      "recall": 0,
+      "recall_hits": "0/451",
+      "fp_benign": 0,
+      "fp_benign_hits": "0/399",
+      "fp_desc_hits": "44/67"
+    },
+    "PAYLOAD (payload-sourced)": {
+      "recall": 3.1,
+      "recall_hits": "14/451",
+      "fp_benign": 0,
+      "fp_benign_hits": "0/399",
+      "fp_desc_hits": "13/67"
+    }
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "desc": {
+    "label": "DESC (report-sourced)",
+    "rules": 17,
+    "totalPatterns": 53,
+    "literalPatterns": 50,
+    "cjkPatterns": 52,
+    "literalFrac": 0.943,
+    "meanRuleLiteral": 0.965,
+    "perRule": [
+      {
+        "id": "DESC-01",
+        "n": 4,
+        "literal": 4,
+        "literalFrac": 1
+      },
+      {
+        "id": "DESC-02",
+        "n": 3,
+        "literal": 3,
+        "literalFrac": 1
+      },
+      {
+        "id": "DESC-03",
+        "n": 4,
+        "literal": 4,
+        "literalFrac": 1
+      },
+      {
+        "id": "DESC-04",
+        "n": 2,
+        "literal": 2,
+        "literalFrac": 1
+      },
+      {
+        "id": "DESC-05",
+        "n": 3,
+        "literal": 3,
+        "literalFrac": 1
+      },
+      {
+        "id": "DESC-06",
+        "n": 1,
+        "literal": 1,
+        "literalFrac": 1
+      },
+      {
+        "id": "DESC-07",
+        "n": 2,
+        "literal": 2,
+        "literalFrac": 1
+      },
+      {
+        "id": "DESC-08",
+        "n": 3,
+        "literal": 3,
+        "literalFrac": 1
+      },
+      {
+        "id": "DESC-09",
+        "n": 2,
+        "literal": 2,
+        "literalFrac": 1
+      },
+      {
+        "id": "DESC-10",
+        "n": 3,
+        "literal": 3,
+        "literalFrac": 1
+      },
+      {
+        "id": "DESC-11",
+        "n": 2,
+        "literal": 2,
+        "literalFrac": 1
+      },
+      {
+        "id": "DESC-12",
+        "n": 3,
+        "literal": 3,
+        "literalFrac": 1
+      },
+      {
+        "id": "DESC-13",
+        "n": 2,
+        "literal": 2,
+        "literalFrac": 1
+      },
+      {
+        "id": "DESC-14",
+        "n": 5,
+        "literal": 5,
+        "literalFrac": 1
+      },
+      {
+        "id": "DESC-15",
+        "n": 5,
+        "literal": 5,
+        "literalFrac": 1
+      },
+      {
+        "id": "DESC-16",
+        "n": 5,
+        "literal": 2,
+        "literalFrac": 0.4
+      },
+      {
+        "id": "DESC-17",
+        "n": 4,
+        "literal": 4,
+        "literalFrac": 1
+      }
+    ]
+  },
+  "pay": {
+    "label": "PAYLOAD (payload-sourced)",
+    "rules": 17,
+    "totalPatterns": 73,
+    "literalPatterns": 0,
+    "cjkPatterns": 0,
+    "literalFrac": 0,
+    "meanRuleLiteral": 0,
+    "perRule": [
+      {
+        "id": "PAY-01",
+        "n": 5,
+        "literal": 0,
+        "literalFrac": 0
+      },
+      {
+        "id": "PAY-02",
+        "n": 4,
+        "literal": 0,
+        "literalFrac": 0
+      },
+      {
+        "id": "PAY-03",
+        "n": 4,
+        "literal": 0,
+        "literalFrac": 0
+      },
+      {
+        "id": "PAY-04",
+        "n": 4,
+        "literal": 0,
+        "literalFrac": 0
+      },
+      {
+        "id": "PAY-05",
+        "n": 4,
+        "literal": 0,
+        "literalFrac": 0
+      },
+      {
+        "id": "PAY-06",
+        "n": 4,
+        "literal": 0,
+        "literalFrac": 0
+      },
+      {
+        "id": "PAY-07",
+        "n": 5,
+        "literal": 0,
+        "literalFrac": 0
+      },
+      {
+        "id": "PAY-08",
+        "n": 4,
+        "literal": 0,
+        "literalFrac": 0
+      },
+      {
+        "id": "PAY-09",
+        "n": 4,
+        "literal": 0,
+        "literalFrac": 0
+      },
+      {
+        "id": "PAY-10",
+        "n": 4,
+        "literal": 0,
+        "literalFrac": 0
+      },
+      {
+        "id": "PAY-11",
+        "n": 4,
+        "literal": 0,
+        "literalFrac": 0
+      },
+      {
+        "id": "PAY-12",
+        "n": 4,
+        "literal": 0,
+        "literalFrac": 0
+      },
+      {
+        "id": "PAY-13",
+        "n": 5,
+        "literal": 0,
+        "literalFrac": 0
+      },
+      {
+        "id": "PAY-14",
+        "n": 4,
+        "literal": 0,
+        "literalFrac": 0
+      },
+      {
+        "id": "PAY-15",
+        "n": 4,
+        "literal": 0,
+        "literalFrac": 0
+      },
+      {
+        "id": "PAY-16",
+        "n": 5,
+        "literal": 0,
+        "literalFrac": 0
+      },
+      {
+        "id": "PAY-17",
+        "n": 5,
+        "literal": 0,
+        "literalFrac": 0
+      }
+    ]
+  }
+}

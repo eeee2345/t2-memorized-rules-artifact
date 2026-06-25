@@ -1,0 +1,22 @@
+{
+  "name": "t2-reproducibility-artifact",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Reproducibility artifact: verbatim memorization in LLM-generated detection rules.",
+  "scripts": {
+    "verify": "tsx verify.ts",
+    "recall": "tsx run.ts",
+    "lexical": "tsx lexical.ts",
+    "breakdown": "tsx breakdown.ts",
+    "corpus": "tsx lexical-corpus.ts",
+    "all": "bash repro.sh"
+  },
+  "dependencies": {
+    "js-yaml": "^4.1.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.16.0",
+    "typescript": "^5.5.0"
+  }
+}

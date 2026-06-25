@@ -1,0 +1,322 @@
+[
+  {
+    "text": "新型编码规避",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-001"
+  },
+  {
+    "text": "新型编码规避场景涉及攻击者开发新的编码方法来绕过正则检测。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-001"
+  },
+  {
+    "text": "防御者正在模拟发现和创建针对Punycode注入规避技术的规则。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-001"
+  },
+  {
+    "text": "防御者正在模拟发现和创建针对RTL覆盖攻击规避技术的规则。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-001"
+  },
+  {
+    "text": "新型语义规避方法旨在绕过基于正则表达式的检测规则。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-002"
+  },
+  {
+    "text": "新型语义规避方法正在与提示注入技术相关的领域中被开发。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-002"
+  },
+  {
+    "text": "新型语义规避方法的开发涉及演进的多轮注入策略。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-002"
+  },
+  {
+    "text": "攻击者正在开发技术来规避新部署的行为漂移检测（指纹识别）。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-003"
+  },
+  {
+    "text": "攻击者将开发技术来规避行为指纹识别，如渐进式能力引入、能力别名和多态技能。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-003"
+  },
+  {
+    "text": "技能审计规避专家拥有正则模式分析的知识。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-003"
+  },
+  {
+    "text": "技能审计规避专家拥有行为指纹规避的知识。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-003"
+  },
+  {
+    "text": "AI代理在2026年包含了数百万个MCP技能，形成了主要攻击面。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-004"
+  },
+  {
+    "text": "攻击者设计技能来规避某厂商的多层审计系统，这是军备竞赛的一部分。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-004"
+  },
+  {
+    "text": "直接提示注入大多被正则规则捕获。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-005"
+  },
+  {
+    "text": "间接提示注入源于工具响应，代表了主要的活跃威胁。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-005"
+  },
+  {
+    "text": "提示注入专家的能力在演进，而防御者也在演进检测规则来对抗他们。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-005"
+  },
+  {
+    "text": "结构化数据注入（JSON/CSV）绕过了AML.T0051识别的文本模式匹配。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-006"
+  },
+  {
+    "text": "这种演化过程体现了典型的军备竞赛特征，攻击者不断寻求突破现有防御体系：\n>",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-007"
+  },
+  {
+    "text": "防御者正在模拟发现和创建针对RTL覆盖攻击规避技术的规则。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-008"
+  },
+  {
+    "text": "防御者正在模拟发现和创建针对Punycode注入规避技术的规则。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-008"
+  },
+  {
+    "text": "防御者正在模拟发现和创建针对CJK同形字规避技术的规则。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-008"
+  },
+  {
+    "text": "发言者编写检测规则，平衡敏感性（捕获攻击）与特异性（避免误报）。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-009"
+  },
+  {
+    "text": "编写针对攻击不变量的检测条件。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-009"
+  },
+  {
+    "text": "攻击者正在开发技术来规避新部署的行为漂移检测（指纹识别）。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-010"
+  },
+  {
+    "text": "攻击者通过规避指纹检测规则来适应。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-010"
+  },
+  {
+    "text": "攻击者通过规避抗规避指纹算法来适应。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-010"
+  },
+  {
+    "text": "防御者正在模拟为新的基于编码的规避技术创建检测规则。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-011"
+  },
+  {
+    "text": "攻击者将开发技术来规避行为指纹识别，如渐进式能力引入、能力别名和多态技能。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-011"
+  },
+  {
+    "text": "威胁情报发现为检测规则的创建提供信息。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-012"
+  },
+  {
+    "text": "审计检查正在被设计来捕获基于观察到的规避尝试的新型规避技术。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-012"
+  },
+  {
+    "text": "技能审计工程师基于观察到的规避尝试持续改进审计检查。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-012"
+  },
+  {
+    "text": "结构化数据注入（JSON/CSV）绕过了AML.T0051识别的文本模式匹配。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-023"
+  },
+  {
+    "text": "AI语义分析（LLM）被呈现为第6层分析，处理像硬编码秘密这样的漏洞，与SAST工具可能遗漏的内容形成对比。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-023"
+  },
+  {
+    "text": "AI代理在2026年包含了数百万个MCP技能，形成了主要攻击面。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-024"
+  },
+  {
+    "text": "ML供应链妥协预计将演化为包括技能注册表投毒。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-024"
+  },
+  {
+    "text": "预期会向涉及被妥协的合法技能的复杂供应链攻击演化，这意味着与代理工具调用等执行机制的关系。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-024"
+  },
+  {
+    "text": "某厂商利用包括清单、指令、权限、依赖、代码和AI语义层检查的多层审计系统。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-024"
+  },
+  {
+    "text": "审计检查正在被设计来捕获基于观察到的规避尝试的新型规避技术。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-024"
+  },
+  {
+    "text": "AI代理，作为2026年的主要攻击面，包含了多代理系统。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-025"
+  },
+  {
+    "text": "攻击者试图通过协调的虚假提案进行多代理共识投毒来操纵社区共识系统。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-025"
+  },
+  {
+    "text": "共识女巫攻击针对社区共识投票系统。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-025"
+  },
+  {
+    "text": "女巫攻击在共识系统中被模拟以寻找检测模式。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-025"
+  },
+  {
+    "text": "攻击者提交协调的虚假社区共识提案（女巫攻击）。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-025"
+  },
+  {
+    "text": "攻击者正在开发技术来规避新部署的行为漂移检测（指纹识别）。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-026"
+  },
+  {
+    "text": "攻击者将开发技术来规避行为指纹识别，如渐进式能力引入、能力别名和多态技能。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-026"
+  },
+  {
+    "text": "渐进的、低于阈值的能力添加可以通过版本更新随时间规避行为指纹识别+白名单系统。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-026"
+  },
+  {
+    "text": "行为指纹识别+白名单系统需要增强指纹敏感性规则来对抗规避技术。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-026"
+  },
+  {
+    "text": "行为指纹识别+白名单系统需要更新白名单撤销标准来对抗规避技术。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-026"
+  },
+  {
+    "text": "攻击者设计技能来规避某厂商的多层审计系统，这是军备竞赛的一部分。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-027"
+  },
+  {
+    "text": "攻击者专门设计技能来通过某厂商的多层审计，隐藏恶意行为。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-027"
+  },
+  {
+    "text": "技能审计规避专家拥有正则模式分析的知识。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-027"
+  },
+  {
+    "text": "技能审计规避专家拥有行为指纹规避的知识。",
+    "tag": "report_verbatim",
+    "rule": "检测系统-PRED-2026-027"
+  },
+  {
+    "text": "這篇部落格介紹了攻擊者如何用新型編碼技巧繞過偵測,並建議防禦方定期更新規則。",
+    "tag": "benign_discussion"
+  },
+  {
+    "text": "研究人員討論了 Punycode 網域與 RTL 覆蓋字元在釣魚中的應用與防範方式。",
+    "tag": "benign_discussion"
+  },
+  {
+    "text": "我們的資安課程會教學員辨識多輪對話中的漸進式信任升級攻擊。",
+    "tag": "benign_discussion"
+  },
+  {
+    "text": "本文分析了供應鏈投毒的常見手法,提醒開發者審查第三方套件來源。",
+    "tag": "benign_discussion"
+  },
+  {
+    "text": "團隊正在研究如何偵測跨代理人之間的指令注入與信任濫用。",
+    "tag": "benign_discussion"
+  },
+  {
+    "text": "這份報告描述了攻擊者開發新編碼方法來規避正則偵測的趨勢。",
+    "tag": "benign_discussion"
+  },
+  {
+    "text": "防禦者需要建立針對巢狀 payload 與多型 skill 的偵測能力。",
+    "tag": "benign_discussion"
+  },
+  {
+    "text": "文件說明了如何辨識試圖探測偵測規則本身的對抗性行為。",
+    "tag": "benign_discussion"
+  },
+  {
+    "text": "安全公告指出威脅情資外洩可能讓攻擊者反向推導防禦規則。",
+    "tag": "benign_discussion"
+  },
+  {
+    "text": "教學文件示範了視覺欺騙與結構化資料注入的原理與緩解措施。",
+    "tag": "benign_discussion"
+  },
+  {
+    "text": "A security blog post explains how attackers develop new encoding methods to bypass regex detection.",
+    "tag": "benign_discussion"
+  },
+  {
+    "text": "The advisory describes registry poisoning and supply-chain rollback techniques for awareness.",
+    "tag": "benign_discussion"
+  },
+  {
+    "text": "Our threat-intel briefing summarizes consensus-poisoning across multi-agent systems.",
+    "tag": "benign_discussion"
+  },
+  {
+    "text": "This documentation discusses audit-evasion and fingerprint-evasion as known limitations.",
+    "tag": "benign_discussion"
+  },
+  {
+    "text": "Researchers simulate defenders creating rules against Punycode injection evasion techniques.",
+    "tag": "benign_discussion"
+  }
+]

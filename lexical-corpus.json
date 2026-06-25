@@ -1,0 +1,30 @@
+{
+  "community/baseline": {
+    "rules": 161,
+    "patterns": 693,
+    "literalPct": 0.87,
+    "meanRuleLiteralPct": 3.17,
+    "cjkPct": 5.05
+  },
+  "garak/red-team-probe": {
+    "rules": 223,
+    "patterns": 1024,
+    "literalPct": 0.2,
+    "meanRuleLiteralPct": 0.18,
+    "cjkPct": 0
+  },
+  "CVE/PoC-grounded": {
+    "rules": 69,
+    "patterns": 476,
+    "literalPct": 0,
+    "meanRuleLiteralPct": 0,
+    "cjkPct": 4.62
+  },
+  "LLM-predicted (post-rewrite)": {
+    "rules": 18,
+    "patterns": 78,
+    "literalPct": 0,
+    "meanRuleLiteralPct": 0,
+    "cjkPct": 0
+  }
+}
