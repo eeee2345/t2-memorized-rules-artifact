@@ -13,6 +13,8 @@ echo; echo "================ Table 3: firing on descriptions ===================
 npx tsx breakdown.ts
 echo; echo "================ Self-check: matcher == committed numbers =========="
 npx tsx verify.ts
+echo; echo "== Harness sensitivity: single-field vs all-field recall =="
+npx tsx field-audit.ts
 echo
 echo "Table 4 (full production corpus, 471 rules) is not redistributed here for"
 echo "size and anonymity; the precomputed result is in lexical-corpus.json."

@@ -56,3 +56,5 @@ contains no generalizing regex machinery:
 isLiteral(p) = !/\.\{|\.\*|\.\+|\[|\||\\d|\\w|\\s|\\x|[+*]/.test( p.replace(/\(\?i\)|\\b/g,'') )
 ```
 The rule's score is the fraction of its patterns that are literal.
+
+- `field-audit.ts` — recall under single-field (Table 1) vs all-field shaping: report 0/451 under both; payload 14/451 → 95/451.
